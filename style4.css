@@ -1,0 +1,44 @@
+.services-section {
+  text-align: center;
+  padding: 50px 0;
+}
+
+.service-icons {
+  display: flex;
+  justify-content: center;
+  gap: 40px; /* Adjust spacing between icons */
+}
+
+.icon-container {
+  width: 150px;
+  height: 150px;
+  background-color: #f0f0f0; /* Default background color */
+  border-radius: 50%; /* Makes the container circular */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.4s ease-in-out, transform 0.6s ease-in-out;
+}
+
+.icon-container:hover {
+  background-color: #007bff; /* New background color on hover */
+  transform: rotate(360deg); /* Rotates the icon 360 degrees on hover */
+}
+
+.icon-container img {
+  width: 70px;
+  height: 70px;
+  pointer-events: none; /* Prevents image from interfering with hover */
+}
+
+.icon-container h3 {
+  margin-top: 10px;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.icon-container:hover h3 {
+  color: #fff; /* Changes text color on hover */
+}
+
